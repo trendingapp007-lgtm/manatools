@@ -1,0 +1,22 @@
+{
+  "id": "/",
+  "name": "ManaTools - మన టూల్స్",
+  "short_name": "ManaTools",
+  "description": "Free daily utility hub for Telugu people with 8 offline-ready calculators & ledgers saved privately in your browser.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F6F8",
+  "theme_color": "#0F766E",
+  "lang": "te",
+  "categories": ["utilities", "finance", "productivity", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
