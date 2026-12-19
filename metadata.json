@@ -1,0 +1,6 @@
+{
+  "name": "ManaTools - మన టూల్స్",
+  "description": "Free daily utility hub for Telugu people featuring 8 offline-ready calculators: Chit Fund Auction, Dairy Milk Bill, Farm Labor & Tractor Rent, House Construction Estimator, Telugu Nakshatra Match, Digital Chadhivimpulu Book, Monthly Ration List Maker, and Village Interest & Gold Wastage Calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
